@@ -1,0 +1,39 @@
+# ideas
+## names
+> clockwork people
+> mechanical people
+
+## content
+- wildlife
+- fleshing out procgen
+	- natural structures
+- other creatures
+	- people who live in artificial structures
+
+## design themes
+- steampunk techy stuff, in a world where working with NPCs is rewarding and fighting them is not at all to your benefit (IRL you can't just make a whole new world on your own!
+	- pipes and steam everywhere
+		- fluid dynamics
+		- mining
+		- things have consistent mass (no blocks turning into tiny items, no carrying around 800 million lbs of stuff)
+- exploring different types of societies?
+- complete sandbox world, but this is not a "blank slate" you can just do what you want with. you have to abide by the laws and rules of society (unless you somehow manage to take over)
+
+## systems
+- mechanical technology: rotation and torque
+	- steam engines and steam power!
+	- rails!
+	- gears everywhere!
+	- machines detached from block grid!
+	- I WANT AIRSHIPS.
+- primitive technology:
+	- cottage industry, in its full, tedious glory
+
+## design goals
+- MINIMAL UI.
+	- no factorio-level inventory management and menus
+	- avoid inventory if at all possible
+		- instead of picking things up and placing them down, they stay in the world.
+		- could you pick up a "stack of rocks" IRL? no way. you put that in a wheelbarrow or truck or something and push/drive it around.
+- "societal survival"
+	- elements of a survival game, you need to fulfill your basic needs (food, sleep, water, shelter), but it's in the context of a steampunk world.
