@@ -1,5 +1,3 @@
-# Data Structures
-
 TODO: consider making all data structures opaque?
 
 common conventions
