@@ -41,6 +41,7 @@ TODO:
 - make header match below
 - swap position of size_t and int (*) in struct its not the same as heap and driving me nuts
 - add the option to never rehash; will be necessary for special applications like pathfinding
+- rename to map or hash_map for shorter/descriptive function names
 
 ```c
 typedef struct hash_table {
