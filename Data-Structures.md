@@ -1,78 +1,63 @@
-TODO: consider making all data structures opaque?
-
 common conventions
-- struct members `size_t size, entries;` specify the max size and number of actual items stored
+- struct members `size_t max_size, size;` specify the max size and number of actual items stored
 - data structures preserve all data by default
 
-## dyn_array_t
-
-TODO:
-- change name from dyn_array_t to array_t, just makes sense
-- add an initial max_size parameter to create()
-- use bool destroy_values instead of separate deep_destroy() function
-- add useful parameter names back to header file as below
-- resize before elements are added that would go above max_size, not after the last element
-- use `size, entries` convention
+## array
 
 ```c
-struct dyn_array_t {
+struct array_t {
 	void **items;
-	size_t size, max_size;
-};
-typedef struct dyn_array_t dyn_array_t;
+	size_t max_size, size;
+}
 
-dyn_array_t *dyn_array_create(void);
-void dyn_array_destroy(dyn_array_t *);
-void dyn_array_deep_destroy(dyn_array_t *);
-void dyn_array_add(dyn_array_t *, void *item);
-void dyn_array_remove(dyn_array_t *, void *item);
-void dyn_array_qsort(dyn_array_t *, int (*compare)(const void *, const void *));
+array_t *array_create(void);
+void array_destroy(array_t *, bool destroy_values);
+
+void array_add(array_t *, void *item);
+void array_remove(array_t *, void *item);
+void array_qsort(array_t *, int (*compare)(const void *, const void *));
 ```
 
-A dynamic array, it reallocs itself when add()-ing too many elements. If you want an array that tracks its own size, this also fulfills that role.
+A dynamic array, it reallocs its memory when adding too many elements. If you want an array that tracks its own size, this will also fulfill that role.
 
-## hash_table
-
-TODO:
-- make hash_buckets opaque, and remove get_pair() from the header, it's not necessary
-- make header match below
-- swap position of size_t and int (*) in struct its not the same as heap and driving me nuts
-- add the option to never rehash; will be necessary for special applications like pathfinding
-- rename to hashmap_t or hash_map_t? add the _t anyways
+## hashmap
 
 ```c
-typedef struct hash_table {
-	hash_bucket **buckets;
+
+typedef unsigned hash_t;
+typedef struct hashbucket_t hashbucket_t;
+
+struct hashmap_t {
+	hashbucket_t **buckets;
+	size_t max_size, size;
 	hash_t (*hash_func)(const void *, size_t);
-	size_t size, entries;
-} hash_table;
+	bool rehashes; // when false, hashmap_set() will never rehash
+};
+typedef struct hashmap_t hashmap_t;
 
-hash_table *hash_table_create(size_t initial_size, hash_t (*hash_func)(const void *, size_t));
-void hash_table_destroy(hash_table *, bool destroy_values);
+hashmap_t *hashmap_create(size_t initial_size, bool rehashes, hash_t (*hash_func)(const void *, size_t));
+void hashmap_destroy(hashmap_t *, bool destroy_values);
 
-void *hash_get(hash_table *, void *key, size_t size_key);
-hash_t hash_set(hash_table *, void *key, size_t size_key, void *value);
-void hash_remove(hash_table *, void *key, size_t size_key, bool destroy_value);
+void *hashmap_get(hashmap_t *, void *key, size_t size_key);
+hash_t hashmap_set(hashmap_t *, void *key, size_t size_key, void *value);
+void hashmap_remove(hashmap_t *, void *key, size_t size_key, bool destroy_value);
 ```
 
 - size_key refers to the size of the data being pointed to
 - keys are hashed using `hash_func`
-- beware of passing local addresses or `free()`-d pointers as keys, the compiler sometimes doesn't catch this
+- beware of passing local addresses or freed pointers as keys, the compiler sometimes doesn't catch this
 
 ## heap
-
-TODO:
-- add default depth for less `malloc()`-ing?
 
 ```c
 struct heap_t {
 	void **items;
-	size_t size, entries;
+	size_t max_size, size;
 	int (*compare)(const void *, const void *);
 };
 typedef struct heap_t heap_t;
 
-heap_t *heap_create(int (*compare)(const void *, const void *));
+heap_t *heap_create(int initial_depth, int (*compare)(const void *, const void *));
 void heap_destroy(heap_t *, bool destroy_values);
 
 void heap_insert(heap_t *, void *item);
@@ -81,6 +66,5 @@ void *heap_peek(heap_t *);
 void *heap_replace(heap_t *, void *item);
 ```
 
-- this is a binary heap
-- sorting compare function works exactly the same as `qsort()`
-- be sure to `free()` popped values that you want freed, this is easy to miss
+- sorting compare function is applied similarly to qsort, you can use the same functions (strcmp for example)
+- be sure to free popped values that you want freed, this is easy to miss
