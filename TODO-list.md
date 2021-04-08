@@ -1,5 +1,3 @@
-# TODO list
-
 ## first priorities
 - documentation and quality of life
 	- this project is now over two months old and almost 2.5k lines, and so is reaching the critical mass where I'm starting to treat old parts of the code like a black box. this hasn't become a big issue so far, but it will
