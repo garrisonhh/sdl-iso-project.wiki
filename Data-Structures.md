@@ -9,8 +9,7 @@ common conventions
 ## dyn_array_t
 
 TODO:
-- change name from dyn_array_t to array, just makes sense.
-  - if you're naming things "array" in the first place that is a mistake
+- change name from dyn_array_t to array_t, just makes sense
 - add an initial max_size parameter to create()
 - use bool destroy_values instead of separate deep_destroy() function
 - add useful parameter names back to header file as below
@@ -41,7 +40,7 @@ TODO:
 - make header match below
 - swap position of size_t and int (*) in struct its not the same as heap and driving me nuts
 - add the option to never rehash; will be necessary for special applications like pathfinding
-- rename to map or hash_map for shorter/descriptive function names
+- rename to hashmap_t or hash_map_t? add the _t anyways
 
 ```c
 typedef struct hash_table {
