@@ -1,4 +1,3 @@
-# ideas
 ## names
 > clockwork people
 > mechanical people
