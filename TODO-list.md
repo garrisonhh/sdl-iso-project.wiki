@@ -12,6 +12,7 @@
 - UI?
 - first drafts of systems
 	- agriculture
+	- tools
 
 ## second priorities
 - gui + interactivity
