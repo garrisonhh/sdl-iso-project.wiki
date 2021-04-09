@@ -19,8 +19,8 @@ void array_remove(array_t *, void *item);
 void array_qsort(array_t *, int (*compare)(const void *, const void *));
 ```
 
-- Will realloc its memory when adding too many elements
-- If you want an array that tracks its own size, this will also fulfill that role.
+- reallocs its memory when adding too many elements
+- Iif you want an array that tracks its own size, this will also fulfill that role.
 
 ## hashmap
 
