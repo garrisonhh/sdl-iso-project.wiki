@@ -9,6 +9,7 @@ struct array_t {
 	void **items;
 	size_t max_size, size;
 }
+typedef struct array_t array_t;
 
 array_t *array_create(void);
 void array_destroy(array_t *, bool destroy_values);
@@ -18,7 +19,8 @@ void array_remove(array_t *, void *item);
 void array_qsort(array_t *, int (*compare)(const void *, const void *));
 ```
 
-A dynamic array, it reallocs its memory when adding too many elements. If you want an array that tracks its own size, this will also fulfill that role.
+- Will realloc its memory when adding too many elements
+- If you want an array that tracks its own size, this will also fulfill that role.
 
 ## hashmap
 
