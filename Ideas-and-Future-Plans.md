@@ -1,6 +1,19 @@
+## alpha 1.0 feature list goals
+
+- picking a name (clearly the most important thing ever)
+- first drafts of major systems (NOT final anything, just get some early iterations out there)
+	- agriculture will probably end up being a core feature
+	- crafts
+	- NPCs which can do some basic things
+- UI and a main menu
+- (potentially) a save system depending on what problems are encountered
+	- a custom binary format would actually probably be easiest
+
 ## names
-> clockwork people
-> mechanical people
+- the philosophical ideas of universal and anthropic mechanism
+	- "clockwork people"
+- the design theme/goal of "societal survival"
+	- ???
 
 ## content
 - wildlife
