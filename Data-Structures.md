@@ -45,9 +45,11 @@ hash_t hashmap_set(hashmap_t *, void *key, size_t size_key, void *value);
 void hashmap_remove(hashmap_t *, void *key, size_t size_key, bool destroy_value);
 ```
 
+- keys are robust: hashmap copies the key data from the key and only compares data, not pointers
+  - the downside of this is that long keys will also be copied, so don't use massive keys
+  - if you want to use strings with strlen and strcmp, make sure to add 1 to the size argument to include 0 termination
 - size_key refers to the size of the data being pointed to
 - keys are hashed using `hash_func`
-- beware of passing local addresses or freed pointers as keys, the compiler sometimes doesn't catch this
 
 ## heap
 
