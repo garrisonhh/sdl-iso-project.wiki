@@ -103,3 +103,6 @@ void list_append(list_t *, void *item);
 // linked list funcs
 void *list_get(list_t *, size_t index);
 ```
+
+- using `push()` and `pop()` will act as a stack by default (push to/pop from root)
+	- use `append()` instead of `push()` for queue functionality
