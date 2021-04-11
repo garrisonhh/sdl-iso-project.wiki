@@ -106,4 +106,4 @@ void list_merge(list_t *, list_t *other);
 
 - using `push()` and `pop()` will act as a stack by default (push to/pop from root)
 	- use `append()` instead of `push()` for queue functionality
-- `list_merge()` pops all items from the second list, but does not destroy it
+- `list_merge()` pops all items from the second list and appends them to the first, but does not destroy it
