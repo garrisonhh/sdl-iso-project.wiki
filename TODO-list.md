@@ -1,8 +1,6 @@
 ## first priorities
 - smart entities
 	- hierarchical state machines are probably the way to go for AI
-- UI
-	- font rendering
 - first drafts of systems
 	- agriculture
 	- tools
