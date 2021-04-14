@@ -1,10 +1,8 @@
 ## first priorities
-- linked lists in appropriate spots
-	- entity buckets
 - smart entities
-	- a\*
 	- hierarchical state machines are probably the way to go for AI
-- UI?
+- UI
+	- font rendering
 - first drafts of systems
 	- agriculture
 	- tools
