@@ -4,6 +4,8 @@
 - first drafts of systems
 	- agriculture
 	- tools
+- camera rotation
+	- rotate in render camera projection step!
 
 ## second priorities
 - gui + interactivity
