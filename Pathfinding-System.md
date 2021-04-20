@@ -1,4 +1,4 @@
-*The only type needed outside of pathing.c is a `path_network_t` instance created through `path_generate_world_network()`, which can then be utilized with `path_find()`. This wiki page exists for assisting in extensibility.*
+*For external usage, `path_network_t` instance is needed, which is created through `path_generate_world_network()` and can then be utilized with `path_find()`.*
 
 pathing header for reference:
 ```c
@@ -43,4 +43,8 @@ path_network_t *path_generate_world_network(world_t *);
 list_t *path_find(path_network_t *, v3i start_pos, v3i goal_pos);
 ```
 
-TODO
+# Path Network
+
+The purpose of the path network is to completely prevent the A\* worst case where attempting to find an impossible path results in fully traversing all nodes connected to the start node. This makes the A\* algorithm a lot more consistent speed-wise for the small cost of an (estimated) ~12-20% extra memory overhead as compared to only storing the pathable node graph.
+
+This is achieved by managing two hashmaps: both mapping a v3i key relating to a pathable location within a world, one to a path node which tracks connected nodes and their traversal weights and the other to a unique group id. Path nodes which are connected are considered to belong to the same 'group', and so their ids will be the same. To check whether a node has been determined to be pathable, you can call `hash_get()` with either hashmap and check for a `NULL` return value.
