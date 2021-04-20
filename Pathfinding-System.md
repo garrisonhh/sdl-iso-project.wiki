@@ -1,4 +1,4 @@
-*For external usage, a `path_network_t` instance is needed, which is created through `path_generate_world_network()` and can then be utilized with `path_find()`.*
+*For external usage, only a `path_network_t` instance is needed, which is created through `path_generate_world_network()` and can then be utilized with `path_find()`.*
 
 pathing header for reference:
 ```c
