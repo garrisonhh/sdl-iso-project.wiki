@@ -1,4 +1,4 @@
-*The only type needed outside of pathing.c is a path_network_t instance created through `path_generate_world_network()`, which can then be utilized with `path_find()`. This wiki page exists for assisting in extensibility.*
+*The only type needed outside of pathing.c is a `path_network_t` instance created through `path_generate_world_network()`, which can then be utilized with `path_find()`. This wiki page exists for assisting in extensibility.*
 
 pathing header for reference:
 ```c
