@@ -44,6 +44,7 @@ void *hashmap_get(hashmap_t *, void *key, size_t size_key);
 hash_t hashmap_set(hashmap_t *, void *key, size_t size_key, void *value);
 void *hashmap_remove(hashmap_t *, void *key, size_t size_key);
 void **hashmap_values(hashmap_t *); // must be freed
+void **hashmap_keys(hashmap_t *); // must be freed
 ```
 
 - size_key refers to the size of the data being pointed to
@@ -52,7 +53,8 @@ void **hashmap_values(hashmap_t *); // must be freed
   - the downside of this is that long keys will also be copied, so don't use massive keys
   - if you want to use strings with strlen and strcmp, make sure to add 1 to the size argument to include 0 termination
 - `hashmap_remove()` returns the `value` pointer
-- to iterate through a hashmap's values, generate an array with `hashmap_values()`
+- to iterate through a hashmap's values or keys, generate an array with `hashmap_values()` or `hashmap_keys()`, remember to free pointer
+  - this returns an array of the actual bucket key and value pointers
 
 ## heap
 
