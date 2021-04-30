@@ -19,6 +19,7 @@ JSON objects in the `textures.json` and `blocks.json` lists follow these formats
 | --- | --- | --- | --- |
 | name | required | string | |
 | texture | optional | string | texture name; defaults to block name |
+| sheet cell | optional | v2i | initial sheet cell for sheet textures |
 | collision | optional | string | none, custom, default; defaults to default |
 | bbox | optional\* | bbox | [float[3], float[3]] |
 
