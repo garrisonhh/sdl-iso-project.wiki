@@ -1,4 +1,6 @@
-There's a lot of "stuff" that needs to be represented in the world, so having an automatic content loading system is super convenient. The content system loads data from JSON files in the assets folder, and saves them to be used and reused. It also tries to provide helpful messages when something is missing, it isn't perfect but will catch most mistakes. Currently textures in `textures.c` and blocks in `block_gen.c` are loaded using the system.
+There's a lot of "stuff" that needs to be represented in the world, so having automatic content loading is super convenient. The content system loads data from JSON files in the assets folder, and saves them to be used and reused. It also tries to provide helpful messages when something is missing, it isn't perfect but will catch most mistakes.
+
+JSON objects in the `textures.json` and `blocks.json` lists follow these formats:
 
 # Textures
 
