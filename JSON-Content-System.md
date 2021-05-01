@@ -8,20 +8,18 @@ JSON objects in the `textures.json` and `blocks.json` lists follow these formats
 | --- | --- | --- | --- |
 | name | required | string | |
 | type | required | string | sprite, texture, voxel, connected, sheet |
-| path | optional | string | path without file ending; defaults to name |
-| transparent | required\* | bool | |
+| path | optional, defaults to name | string | path from assets/ without file ending |
+| transparent | required, except for voxels and sprites\* | bool | |
 
-\**voxels and sprites are never transparent, they will always be false*
+\**voxels and sprites are never transparent.*
 
 # Blocks
 
 | Key | Status | Type | Possible Values |
 | --- | --- | --- | --- |
 | name | required | string | |
-| type | optional | string | stateless; defaults to stateless |
-| texture | optional | string | texture name; defaults to block name |
+| type | optional | string | stateless, plant; defaults to stateless |
+| texture | optional, defaults to name | string | texture name |
 | sheet cell | optional | v2i | initial sheet cell for sheet textures |
 | collision | optional | string | none, custom, default; defaults to default |
-| bbox | optional\* | bbox | [float[3], float[3]] |
-
-\**required for custom collision*
+| bbox | required for custom collision | bbox | [v3d position, v3d size] |
