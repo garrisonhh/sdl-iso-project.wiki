@@ -21,5 +21,5 @@ JSON objects in the `textures.json` and `blocks.json` lists follow these formats
 | type | optional | string | stateless, plant; defaults to stateless |
 | texture | optional, defaults to name | string | texture name |
 | sheet cell | optional | v2i | initial sheet cell for sheet textures |
-| collision | optional | string | none, custom, default; defaults to default |
+| collision | optional, defaults to default | string | none, custom, default |
 | bbox | required for custom collision | bbox | [v3d position, v3d size] |
