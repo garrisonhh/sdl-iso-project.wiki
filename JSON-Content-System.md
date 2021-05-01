@@ -18,7 +18,7 @@ JSON objects in the `textures.json` and `blocks.json` lists follow these formats
 | Key | Status | Type | Possible Values |
 | --- | --- | --- | --- |
 | name | required | string | |
-| type | optional | string | stateless, plant; defaults to stateless |
+| type | optional, defaults to stateless | string | stateless, plant |
 | texture | optional, defaults to name | string | texture name |
 | sheet cell | optional | v2i | initial sheet cell for sheet textures |
 | collision | optional, defaults to default | string | none, custom, default |
