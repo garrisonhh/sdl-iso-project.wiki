@@ -7,8 +7,8 @@ JSON objects in the `textures.json` and `blocks.json` lists follow these formats
 | Key | Status | Type | Possible Values |
 | --- | --- | --- | --- |
 | name | required | string | |
-| path | optional | string | path without file ending; defaults to name |
 | type | required | string | sprite, texture, voxel, connected, sheet |
+| path | optional | string | path without file ending; defaults to name |
 | transparent | required\* | bool | |
 
 \**voxels and sprites are never transparent, they will always be false*
@@ -18,6 +18,7 @@ JSON objects in the `textures.json` and `blocks.json` lists follow these formats
 | Key | Status | Type | Possible Values |
 | --- | --- | --- | --- |
 | name | required | string | |
+| type | optional | string | stateless; defaults to stateless |
 | texture | optional | string | texture name; defaults to block name |
 | sheet cell | optional | v2i | initial sheet cell for sheet textures |
 | collision | optional | string | none, custom, default; defaults to default |
