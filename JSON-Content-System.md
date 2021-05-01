@@ -4,22 +4,22 @@ JSON objects in the `textures.json` and `blocks.json` lists follow these formats
 
 # Textures
 
-| Key | Status | Type | Possible Values |
+| Key | Type | Status | Possible Values |
 | --- | --- | --- | --- |
-| name | required | string | |
-| type | required | string | sprite, texture, voxel, connected, sheet |
-| path | optional, defaults to name | string | path from assets/ without file ending |
-| transparent | required, except for voxels and sprites\* | bool | |
+| name | string | required | |
+| type | string | required | sprite, texture, voxel, connected, sheet |
+| path | string | optional, defaults to name | path from assets/ without file ending |
+| transparent | bool | required, except for voxels and sprites\* | |
 
 \**voxels and sprites are never transparent.*
 
 # Blocks
 
-| Key | Status | Type | Possible Values |
+| Key | Type | Status | Possible Values |
 | --- | --- | --- | --- |
-| name | required | string | |
-| type | optional, defaults to stateless | string | stateless, plant |
-| texture | optional, defaults to name | string | texture name |
-| sheet cell | optional | v2i | initial sheet cell for sheet textures |
-| collision | optional, defaults to default | string | none, custom, default |
-| bbox | required for custom collision | bbox | [v3d position, v3d size] |
+| name | string | required | |
+| type | string | optional, defaults to stateless | stateless, plant |
+| texture | string | optional, defaults to name | texture name |
+| sheet cell | v2i | optional | initial sheet cell for sheet textures |
+| collision | string | optional, defaults to default | none, custom, default |
+| bbox | bbox | required for custom collision | [v3d position, v3d size] |
