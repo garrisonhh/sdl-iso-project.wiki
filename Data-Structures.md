@@ -81,6 +81,8 @@ void *heap_replace(heap_t *, void *item);
 ## list
 
 ```c
+#define LIST_FOREACH(node, list) for (node = list->root; node != NULL; node = node->next)
+
 struct list_node_t {
 	void *item;
 	struct list_node_t *next;
@@ -103,6 +105,8 @@ void list_append(list_t *, void *item);
 
 void *list_get(list_t *, size_t index);
 
+// directly compares pointers
+void *list_remove(list_t *, void *item);
 void list_merge(list_t *, list_t *other);
 ```
 
