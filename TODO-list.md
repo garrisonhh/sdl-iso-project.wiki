@@ -8,14 +8,13 @@
     - no "biome" construct, instead use parameters about world
       - temperature
       - water
+        - requires fluid sim stuff
         - ground moisture for plants
     - natural features
       - multi-block objects
         - though it is a voxel system, not everything should be a voxel - think large rocks, trees that fall down when cut, etc
 - smart entities
   - hierarchical state machines are probably the way to go for AI
-- camera rotation
-  - rotate in render camera projection step!
 
 ## second priorities
 - gui + interactivity
@@ -26,4 +25,6 @@
     - this means believable, well-defined, predictable, interesting systems
     - this also means actions need to take place visually, within the world, rather than inside a GUI
   - this is a second priority because I want to create a convincing world before all else. 
-- fluid systems
+- ramps redo
+  - IDEA: use 2 parameters, 6-way direction (one of -x, +x, ... +z) and 4 corners values in range [0.0, 1.0]. then you can check bbox collide and LERP entity position to determine collision!
+  - art for this is problematic, solve art issue before implementing
