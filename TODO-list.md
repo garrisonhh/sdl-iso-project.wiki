@@ -1,4 +1,8 @@
 ## first priorities
+- palette.json
+  - water_colors
+    - some sort of procedural drawing
+  - voxel_tex outlines
 - first drafts of systems
   - natural world
   - agriculture
