@@ -2,7 +2,9 @@ There's a lot of "stuff" that needs to be represented in the world, so having au
 
 JSON objects in the `textures.json` and `blocks.json` lists follow these formats:
 
-# Textures
+# textures.json
+
+## textures
 
 | Key | Type | Status | Possible Values |
 | --- | --- | --- | --- |
@@ -13,7 +15,9 @@ JSON objects in the `textures.json` and `blocks.json` lists follow these formats
 
 \**voxels and sprites are never transparent.*
 
-# Blocks
+# blocks.json
+
+## blocks
 
 | Key | Type | Status | Possible Values |
 | --- | --- | --- | --- |
@@ -23,3 +27,16 @@ JSON objects in the `textures.json` and `blocks.json` lists follow these formats
 | `sheet cell` | `v2i` | optional | initial sheet cell for sheet textures |
 | `collision` | `string` | optional, defaults to default | none, custom, default |
 | `bbox` | `bbox_t` | required for custom collision | [v3d position, v3d size] |
+| `subtype` | `string` | required for certain block types\* | name of subtype (see below) |
+
+\**see subtypes below for which are required *
+
+## subtypes
+
+### plant
+
+| Key | Type | Status | Possible Values |
+| --- | --- | --- | --- |
+| `name` | `string` | required | |
+| `fullgrown` | `int` | required | maximum growth value (number of textures - 1) |
+| `growth-rate` | `double` | required | growth delta per second |
