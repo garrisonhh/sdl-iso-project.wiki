@@ -29,7 +29,7 @@ JSON objects in the `textures.json` and `blocks.json` lists follow these formats
 | `bbox` | `bbox_t` | required for custom collision | [v3d position, v3d size] |
 | `subtype` | `string` | required for certain block types\* | name of subtype (see below) |
 
-\**see subtypes below for which are required *
+\**see subtypes below for which are required*
 
 ## subtypes
 
