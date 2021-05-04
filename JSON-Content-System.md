@@ -27,7 +27,7 @@ Each subheader below specifies the format of each object in its list within the 
 | `sheet cell` | `v2i` | optional | initial sheet cell for sheet textures |
 | `collision` | `string` | optional, defaults to default | none, custom, default |
 | `bbox` | `bbox_t` | required for custom collision | [v3d position, v3d size] |
-| `subtype` | `string` | required for certain block types\* | name of subtype (see below) |
+| `subtype` | `string` | required for certain block types\* | name of subtype |
 
 \**see subtypes below for which are required*
 
