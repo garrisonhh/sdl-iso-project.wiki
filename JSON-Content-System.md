@@ -12,6 +12,7 @@ Each subheader below specifies the format of each object in its list within the 
 | `path` | `string` | optional, defaults to name | path from assets/ without file ending |
 | `type` | `string` | required | sprite, texture, voxel, connected, sheet |
 | `transparent` | `bool` | required, except for voxels and sprites\* | |
+| `sprite-type` | `string` | optional, sprite only | static, human; defaults to static |
 | `sprite-size` | `v2i` | optional, sprite only | size of sprite in its sheet, defaults to image size |
 | `anim-lengths` | `int[]` | optional, sprite only | lengths of each animation row, defaults to `[1]` |
 
