@@ -9,9 +9,11 @@ Each subheader below specifies the format of each object in its list within the 
 | Key | Type | Status | Possible Values |
 | --- | --- | --- | --- |
 | `name` | `string` | required | |
-| `type` | `string` | required | sprite, texture, voxel, connected, sheet |
 | `path` | `string` | optional, defaults to name | path from assets/ without file ending |
+| `type` | `string` | required | sprite, texture, voxel, connected, sheet |
 | `transparent` | `bool` | required, except for voxels and sprites\* | |
+| `sprite-size` | `v2i` | optional, sprite only | size of sprite in its sheet, defaults to image size |
+| `anim-lengths` | `int[]` | optional, sprite only | lengths of each animation row, defaults to `[1]` |
 
 \**voxels and sprites are never transparent.*
 
