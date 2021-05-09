@@ -28,7 +28,8 @@
   - a big part of the game I'm envisioning is AI which can interact with the world in the same way the player can, and vice versa
     - this means believable, well-defined, predictable, interesting systems
     - this also means actions need to take place visually, within the world, rather than inside a GUI
-  - this is a second priority because I want to create a convincing world before all else. 
+  - this is a second priority because I want to create a convincing world before all else.
+- animation FSMs
 - ramps redo
   - IDEA: use 2 parameters, 6-way direction (one of -x, +x, ... +z) and 4 corners values in range [0.0, 1.0]. then you can check bbox collide and LERP entity position to determine collision!
   - art for this is problematic, solve art issue before implementing
