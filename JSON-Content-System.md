@@ -4,8 +4,6 @@ Each subheader below specifies the format of each object in its list within the 
 
 # textures.json
 
-## textures
-
 | Key | Type | Status | Possible Values |
 | --- | --- | --- | --- |
 | `name` | `string` | required | |
