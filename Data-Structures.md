@@ -1,5 +1,5 @@
 common conventions
-- struct members `size_t max_size, size;` specify the max size and number of actual items stored
+- struct members `size_t max_size, size, min_size;` specify the max size (aka number of items currently allocated for), number of actual items stored, and the minimum allocated size (to prevent unnecessary realloc calls when you can estimate size)
 - data structures preserve all data by default
 
 ## array
@@ -7,7 +7,7 @@ common conventions
 ```c
 struct array_t {
 	void **items;
-	size_t max_size, size;
+	size_t max_size, size, min_size;
 }
 typedef struct array_t array_t;
 
