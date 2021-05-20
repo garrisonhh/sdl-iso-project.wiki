@@ -51,4 +51,3 @@ fonts does not use a list, but a set number of fonts corresponding to `font_e` (
 | --- | --- | --- | --- |
 | `path` | `string` | required | path to font sheet from assets/ |
 | `char-size` | `v2i` | required | size of one character |
-| `sheet-size` | `v2i` | required | grid size of font sheet |
