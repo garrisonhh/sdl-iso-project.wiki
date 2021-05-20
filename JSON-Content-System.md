@@ -47,7 +47,6 @@ Each subheader below specifies the format of each object in its list within the 
 
 fonts does not use a list, but a set number of fonts corresponding to `font_e` (see fonts.h and `fonts_load` in font.c)
 
-
 | Key | Type | Status | Possible Values |
 | --- | --- | --- | --- |
 | `path` | `string` | required | path to font sheet from assets/ |
