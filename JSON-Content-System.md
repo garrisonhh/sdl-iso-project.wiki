@@ -12,6 +12,7 @@ Each subheader below specifies the format of each object in its list within the 
 | `transparent` | `bool` | required, except for voxels and sprites\* | |
 | `sprite-type` | `string` | optional, sprite only | static, human; defaults to static |
 | `sprite-size` | `v2i` | optional, sprite only | size of sprite in its sheet, defaults to image size |
+| `sprite-offset` | `v2i` | optional, sprite only | offset of sprite drawing |
 | `anim-lengths` | `int[]` | optional, sprite only | lengths of each animation row, defaults to `[1]` |
 | `connected-tags` | `string[]` | optional | connected textured-blocks connect to blocks with shared tags |
 
