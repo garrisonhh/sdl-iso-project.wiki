@@ -7,7 +7,7 @@ Each subheader below specifies the format of each object in its list within the 
 | Key | Type | Status | Possible Values |
 | --- | --- | --- | --- |
 | `name` | `string` | required | |
-| `path` | `string` | optional, defaults to name | path from assets/ without file ending |
+| `path` | `string` | required | path from assets/ without file ending |
 | `type` | `string` | required | sprite, texture, voxel, connected, sheet |
 | `transparent` | `bool` | required, except for voxels and sprites\* | |
 | `sprite-type` | `string` | optional, sprite only | static, human; defaults to static |
