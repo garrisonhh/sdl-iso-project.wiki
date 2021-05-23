@@ -1,4 +1,4 @@
-## alpha 1.0 feature list goals
+## alpha 0.0.0 feature list goals
 
 - picking a name (clearly the most important thing ever)
 - first drafts of major systems (NOT final anything, just get some early iterations out there)
