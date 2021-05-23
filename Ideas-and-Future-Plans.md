@@ -10,17 +10,10 @@
 	- a custom binary format would actually probably be easiest
 
 ## names
-- the philosophical ideas of universal and anthropic mechanism
+- the philosophical ideas of universal and anthropic mechanism, realism
 	- "clockwork people"
 - the design theme/goal of "societal survival"
 	- ???
-
-## content
-- wildlife
-- fleshing out procgen
-	- natural structures
-- other creatures
-	- people who live in artificial structures
 
 ## design themes
 - steampunk techy stuff, in a world where working with NPCs is rewarding and fighting them is not at all to your benefit (IRL you can't just make a whole new world on your own!
@@ -49,3 +42,4 @@
 		- could you pick up a "stack of rocks" IRL? no way. you put that in a wheelbarrow or truck or something and push/drive it around.
 - "societal survival"
 	- elements of a survival game, you need to fulfill your basic needs (food, sleep, water, shelter), but it's in the context of a steampunk world.
+	- capital R Realism
