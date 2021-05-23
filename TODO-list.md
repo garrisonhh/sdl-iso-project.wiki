@@ -20,7 +20,7 @@
 - smart entities
   - hierarchical state machines are probably the way to go for AI
 
-## second priorities
+## second priorities and maybes
 - gui + interactivity
   - kind of bundled into one. a goal for this project is avoiding overwhelming, confusing UI in other sandbox games like dwarf fortress, factorio, even minecraft's ui can be confusing at times
     - this means minimalism, but not hiding information
@@ -33,3 +33,8 @@
 - ramps redo
   - IDEA: use 2 parameters, 6-way direction (one of -x, +x, ... +z) and 4 corners values in range [0.0, 1.0]. then you can check bbox collide and LERP entity position to determine collision!
   - art for this is problematic, solve art issue before implementing
+- 'knowledge and skill' system rather than some kind of tech tree
+  - reading books, observing someone complete a task, being taught, etc. will give you knowledge in a task
+- reputation and impressions instead of directly choosing roles
+  - NPCs remember how you have interacted in the past
+  - how you present yourself has an impact on how you are viewed by NPCs
