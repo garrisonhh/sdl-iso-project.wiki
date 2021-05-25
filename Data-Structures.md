@@ -14,13 +14,13 @@ typedef struct array_t array_t;
 array_t *array_create(void);
 void array_destroy(array_t *, bool destroy_values);
 
-void array_add(array_t *, void *item);
+void array_push(array_t *, void *item);
+void *array_pop(array_t *);
 void array_remove(array_t *, void *item);
 void array_qsort(array_t *, int (*compare)(const void *, const void *));
 ```
 
-- reallocs its memory when adding too many elements
-- Iif you want an array that tracks its own size, this will also fulfill that role.
+- reallocs its memory when pushing and popping
 
 ## hashmap
 
