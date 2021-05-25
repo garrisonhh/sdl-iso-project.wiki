@@ -25,37 +25,46 @@ void array_qsort(array_t *, int (*compare)(const void *, const void *));
 ## hashmap
 
 ```c
-
-typedef unsigned hash_t;
 typedef struct hashbucket_t hashbucket_t;
+typedef struct hashmap_t hashmap_t;
+typedef struct hashmap_iter_t hashmap_iter_t;
 
 struct hashmap_t {
-	hashbucket_t **buckets;
+	hashbucket_t *buckets;
 	size_t max_size, size, min_size;
-	hash_t (*hash_func)(const void *, size_t);
-	bool rehashes; // when false, hashmap_set() will never rehash
+	hashmap_funcs_t funcs;
 };
-typedef struct hashmap_t hashmap_t;
 
-hashmap_t *hashmap_create(size_t initial_size, bool rehashes, hash_t (*hash_func)(const void *, size_t));
+// hashmap
+hashmap_t *hashmap_create(size_t initial_size, hashable_e hash_type);
 void hashmap_destroy(hashmap_t *, bool destroy_values);
 
-void *hashmap_get(hashmap_t *, void *key, size_t size_key);
-hash_t hashmap_set(hashmap_t *, void *key, size_t size_key, void *value);
-void *hashmap_remove(hashmap_t *, void *key, size_t size_key);
-bool hashmap_contains(hashmap_t *, void *key, size_t size_key);
-void **hashmap_values(hashmap_t *); // must be freed
-void **hashmap_keys(hashmap_t *); // must be freed
+void *hashmap_get(hashmap_t *, const void *key);
+void hashmap_set(hashmap_t *, const void *key, const void *value);
+void *hashmap_remove(hashmap_t *, const void *key);
+
+void hashmap_print(hashmap_t *, size_t, size_t);
+
+// hashmap iterator
+hashmap_iter_t *hashmap_iter_create(hashmap_t *);
+
+void hashmap_iter_reset(hashmap_iter_t *);
+void *hashmap_iter_next(hashmap_iter_t *); // returns NULL when done
 ```
 
-- size_key refers to the size of the data being pointed to
-- keys are hashed using `hash_func` passed to `hashmap_create()`
+```c
+// hashable enum (located in hashable.h)
+enum hashable_e {
+	HASH_UNSIGNED,
+	HASH_STRING,
+	HASH_V3I,
+};
+typedef enum hashable_e hashable_e;
+```
+- hashmaps handle key types through the `hashable_e` enum entry
 - keys are robust: hashmap copies the key data from the key and only compares data, not pointers
   - the downside of this is that long keys will also be copied, so don't use massive keys
-  - if you want to use strings with strlen and strcmp, make sure to add 1 to the size argument to include 0 termination
 - `hashmap_remove()` returns the `value` pointer
-- to iterate through a hashmap's values or keys, generate an array with `hashmap_values()` or `hashmap_keys()`, remember to free pointer
-  - this returns an array of the actual bucket key and value pointers
 
 ## heap
 
