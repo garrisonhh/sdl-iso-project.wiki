@@ -1,8 +1,4 @@
 ## first priorities
-- palette.json
-  - water_colors
-    - some sort of procedural drawing
-  - voxel_tex outlines
 - first drafts of systems
   - natural world
   - agriculture
@@ -11,8 +7,8 @@
   - as concrete as possible
     - no "biome" construct, instead use parameters about world
       - temperature
-      - water
-        - requires fluid sim stuff
+      - moisture
+        - water would require some kind of fluid simulation, maybe model off of dwarf fortress?
         - ground moisture for plants
     - natural features
       - multi-block objects
