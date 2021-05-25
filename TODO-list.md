@@ -1,7 +1,7 @@
 ## first priorities
 - first drafts of systems
   - natural world
-  - agriculture
+    - agriculture
   - tools
 - procedural generation
   - as concrete as possible
