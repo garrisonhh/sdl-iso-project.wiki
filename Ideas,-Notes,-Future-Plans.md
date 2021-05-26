@@ -2,18 +2,28 @@
 
 - picking a name (clearly the most important thing ever)
 - first drafts of major systems (NOT final anything, just get some early iterations out there)
-	- agriculture will probably end up being a core feature
-	- crafts
-	- NPCs which can do some basic things
+  - agriculture will probably end up being a core feature
+  - crafts
+  - NPCs which can do some basic things
 - UI and a main menu
 - (potentially) a save system depending on what problems are encountered
-	- a custom binary format would actually probably be easiest
+  - a custom binary format would actually probably be easiest
 
-## names
-- the philosophical ideas of universal and anthropic mechanism, realism
-	- "clockwork people"
-- the design theme/goal of "societal survival"
-	- ???
+## procedural generation
+- remember to start simple and iterate
+- distribution
+  - concepts
+    - barnacling
+      - large objects should be surrounded by smaller objects
+    - footing
+      - objects placed in an environment should have an effect on the environment
+    - greebling
+      - give objects texture
+  - algorithms
+    - poisson disks
+    - halton sequence
+    - voronoi/delaunay ofc
+- particle simulations?
 
 ## design themes
 - steampunk techy stuff, in a world where working with NPCs is rewarding and fighting them is not at all to your benefit (IRL you can't just make a whole new world on your own!
