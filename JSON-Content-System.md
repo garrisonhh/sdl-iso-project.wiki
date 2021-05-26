@@ -4,19 +4,28 @@ Each subheader below specifies the format of each object in its list within the 
 
 # textures.json
 
+## textures
+
 | Key | Type | Status | Possible Values |
 | --- | --- | --- | --- |
 | `name` | `string` | required | |
 | `path` | `string` | required | path from assets/ without file ending |
-| `type` | `string` | required | sprite, texture, voxel, connected, sheet |
-| `transparent` | `bool` | required, except for voxels and sprites\* | |
-| `sprite-type` | `string` | optional, sprite only | static, human; defaults to static |
-| `sprite-size` | `v2i` | optional, sprite only | size of sprite in its sheet, defaults to image size |
-| `sprite-offset` | `v2i` | optional, sprite only | offset of sprite drawing |
-| `anim-lengths` | `int[]` | optional, sprite only | lengths of each animation row, defaults to `[1]` |
+| `type` | `string` | required | texture, voxel, connected, sheet |
+| `transparent` | `bool` | required, except for voxels\* | |
 | `connected-tags` | `string[]` | optional | connected textured-blocks connect to blocks with shared tags |
 
-\**voxels and sprites are never transparent.*
+\**voxels are never transparent.*
+
+## sprites
+
+| Key | Type | Status | Possible Values |
+| --- | --- | --- | --- |
+| `name` | `string` | required | |
+| `path` | `string` | required | path from assets/ without file ending |
+| `type` | `string` | optional | static, human; defaults to static |
+| `size` | `v2i` | optional | size of sprite in its sheet, defaults to image size |
+| `offset` | `v2i` | optional | offset of sprite drawing |
+| `anim-lengths` | `int[]` | optional | lengths of each animation row, defaults to `[1]` |
 
 # blocks.json
 
