@@ -3,9 +3,11 @@
   - natural world
     - agriculture
   - tools
+    - block breaking, holding, placing
 - procedural generation
   - as concrete as possible
-    - no "biome" construct, instead use parameters about world
+    - no "biome" artificial construct, things should be gradients
+      - different blocks are generated at different temperature/moisture/??? values
       - temperature
       - moisture
         - water would require some kind of fluid simulation, maybe model off of dwarf fortress?
